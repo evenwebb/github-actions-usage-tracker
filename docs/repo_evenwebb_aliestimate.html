@@ -222,7 +222,7 @@
         <div class="header">
             <h1>&#9889; Actions Usage</h1>
             <div class="header-right">
-                <span class="muted" style="font-size:0.8rem">Data through 2026-12-01</span>
+                <span class="muted" style="font-size:0.8rem">Data through 2026-12-02</span>
                 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark mode">
                     <span class="light-icon">&#9728;&#65039;</span>
                     <span class="dark-icon">&#127769;</span>
@@ -266,12 +266,43 @@
         <thead><tr><th>Workflow</th><th>Runs</th><th>Avg Dur</th><th>Total Min</th><th>Wasted</th><th>Success</th></tr></thead>
         <tbody>
             
-            <tr><td colspan="6" class="muted">No workflow runs this month.</td></tr>
+            <tr>
+                <td class="mono">Refresh bot IP list</td>
+                <td>1</td>
+                <td class="mono">13.0s</td>
+                <td class="mono">1.0</td>
+                <td class="mono">0</td>
+                <td>
+                    
+                    
+                    <span class="badge badge-success">100.0%</span>
+                    
+                </td>
+            </tr>
             
         </tbody>
     </table>
 </div>
 
+
+<div class="card">
+    <h2>Workflow Efficiency</h2>
+    <div class="muted" style="margin-bottom:0.75rem">Minutes consumed per successful run. Higher = more expensive per success.</div>
+    <table>
+        <thead><tr><th>Workflow</th><th>Runs</th><th>Successes</th><th>Total Min</th><th>Min/Success</th></tr></thead>
+        <tbody>
+            
+            <tr>
+                <td class="mono">Refresh bot IP list</td>
+                <td>1</td>
+                <td>1</td>
+                <td class="mono">1.0</td>
+                <td class="mono">1.0</td>
+            </tr>
+            
+        </tbody>
+    </table>
+</div>
 
 
 
@@ -285,8 +316,8 @@
                 
                 <tr>
                     <td class="mono">refresh</td>
-                    <td>31</td>
-                    <td class="mono">28.0 min</td>
+                    <td>32</td>
+                    <td class="mono">29.0 min</td>
                 </tr>
                 
                 <tr>
@@ -318,8 +349,8 @@
                 
                 <tr>
                     <td class="mono">Run actions/checkout@v5</td>
-                    <td>28</td>
-                    <td class="mono">130.0s</td>
+                    <td>29</td>
+                    <td class="mono">135.0s</td>
                 </tr>
                 
                 <tr>
@@ -342,14 +373,14 @@
                 
                 <tr>
                     <td class="mono">Set up PHP</td>
-                    <td>28</td>
-                    <td class="mono">79.0s</td>
+                    <td>29</td>
+                    <td class="mono">81.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Upload bot IP list</td>
-                    <td>28</td>
-                    <td class="mono">76.0s</td>
+                    <td>29</td>
+                    <td class="mono">78.0s</td>
                 </tr>
                 
                 <tr>
@@ -370,6 +401,12 @@
     <table style="margin-top: 1rem;">
         <thead><tr><th>Month</th><th>Minutes</th><th>Runs</th></tr></thead>
         <tbody>
+            
+            <tr>
+                <td class="mono">2026-12</td>
+                <td class="mono">1.0</td>
+                <td>1</td>
+            </tr>
             
             <tr>
                 <td class="mono">2026-11</td>
@@ -408,7 +445,7 @@
 
         <footer>
             <span>GitHub Actions Usage Tracker</span>
-            <span>Last updated: 2026-12-01 15:10 UTC</span>
+            <span>Last updated: 2026-12-02 20:52 UTC</span>
         </footer>
     </div>
 
@@ -479,7 +516,7 @@
         danger: style.getPropertyValue('--danger').trim(),
     };
 
-    const recent = [{"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T01:32:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T01:33:43Z", "queue_seconds": 33764.0}, {"billable_minutes_total": 0.0, "conclusion": "skipped", "created_at": "2026-11-19T01:36:41Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T10:48:26Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T10:56:53Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T11:43:28Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T11:44:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T11:52:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T11:52:55Z", "queue_seconds": 0.0}, {"billable_minutes_total": 4.0, "conclusion": "failure", "created_at": "2026-11-19T13:01:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "skipped", "created_at": "2026-11-19T13:04:35Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T13:40:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T13:41:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T13:50:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T13:50:49Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T13:58:47Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T13:59:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T14:54:12Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T14:55:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-20T10:37:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-21T10:17:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-22T10:23:33Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-23T11:22:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-24T12:58:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-25T11:48:09Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-26T11:33:23Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-27T11:28:20Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-28T10:56:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-29T11:04:15Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-30T12:26:06Z", "queue_seconds": 0.0}];
+    const recent = [{"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T01:33:43Z", "queue_seconds": 33764.0}, {"billable_minutes_total": 0.0, "conclusion": "skipped", "created_at": "2026-11-19T01:36:41Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T10:48:26Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T10:56:53Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T11:43:28Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T11:44:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T11:52:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T11:52:55Z", "queue_seconds": 0.0}, {"billable_minutes_total": 4.0, "conclusion": "failure", "created_at": "2026-11-19T13:01:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "skipped", "created_at": "2026-11-19T13:04:35Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T13:40:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T13:41:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T13:50:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T13:50:49Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T13:58:47Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T13:59:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-11-19T14:54:12Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-19T14:55:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-20T10:37:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-21T10:17:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-22T10:23:33Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-23T11:22:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-24T12:58:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-25T11:48:09Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-26T11:33:23Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-27T11:28:20Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-28T10:56:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-29T11:04:15Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-11-30T12:26:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-01T19:58:35Z", "queue_seconds": 0.0}];
     new Chart(document.getElementById('sparkline'), {
         type: 'bar',
         data: {
@@ -507,10 +544,10 @@
     new Chart(document.getElementById('repoMonthlyChart'), {
         type: 'bar',
         data: {
-            labels: ["2026-08", "2026-09", "2026-10", "2026-11"],
+            labels: ["2026-08", "2026-09", "2026-10", "2026-11", "2026-12"],
             datasets: [{
                 label: 'Minutes',
-                data: [25.0, 12.0, 31.0, 73.0],
+                data: [25.0, 12.0, 31.0, 73.0, 1.0],
                 backgroundColor: colors.bar,
                 borderColor: colors.line,
                 borderWidth: 1
