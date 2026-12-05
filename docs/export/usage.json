@@ -1,5 +1,203 @@
 [
   {
+    "run_id": 47490663569,
+    "repo": "evenwebb/evenwebb",
+    "workflow_name": "Update Profile README",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-05T06:46:26Z",
+    "duration_seconds": 17.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47443020028,
+    "repo": "evenwebb/epic-free-games-scraper",
+    "workflow_name": "Scrape Epic Games and Deploy to GitHub Pages",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T22:59:59Z",
+    "duration_seconds": 17.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47419087337,
+    "repo": "evenwebb/evenwebb",
+    "workflow_name": "Update Profile README",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T20:29:23Z",
+    "duration_seconds": 22.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47410218849,
+    "repo": "evenwebb/penrice-calendar-scraper",
+    "workflow_name": "Update iCal Feed",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T19:37:24Z",
+    "duration_seconds": 12.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47409007249,
+    "repo": "evenwebb/stmewan-parish-council-calendar",
+    "workflow_name": "pages build and deployment",
+    "event": "dynamic",
+    "conclusion": "success",
+    "created_at": "2026-12-04T19:30:30Z",
+    "duration_seconds": 33.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 3.0
+  },
+  {
+    "run_id": 47408948578,
+    "repo": "evenwebb/stmewan-parish-council-calendar",
+    "workflow_name": "Update iCal Feed",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T19:30:11Z",
+    "duration_seconds": 17.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47402116262,
+    "repo": "evenwebb/merlin-cinemas",
+    "workflow_name": "pages build and deployment",
+    "event": "dynamic",
+    "conclusion": "success",
+    "created_at": "2026-12-04T18:51:13Z",
+    "duration_seconds": 49.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 3.0
+  },
+  {
+    "run_id": 47401988466,
+    "repo": "evenwebb/merlin-cinemas",
+    "workflow_name": "Scrape Cinema Calendar",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T18:50:30Z",
+    "duration_seconds": 42.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47398808528,
+    "repo": "evenwebb/wtw-cinemas",
+    "workflow_name": "pages build and deployment",
+    "event": "dynamic",
+    "conclusion": "success",
+    "created_at": "2026-12-04T18:32:25Z",
+    "duration_seconds": 42.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 3.0
+  },
+  {
+    "run_id": 47398399036,
+    "repo": "evenwebb/wtw-cinemas",
+    "workflow_name": "Scrape Cinema Calendar",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T18:30:12Z",
+    "duration_seconds": 133.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 3.0
+  },
+  {
+    "run_id": 47389870692,
+    "repo": "evenwebb/tesla-owners-club-uk-events-calendar",
+    "workflow_name": "Deploy GitHub Pages",
+    "event": "workflow_dispatch",
+    "conclusion": "success",
+    "created_at": "2026-12-04T17:42:24Z",
+    "duration_seconds": 26.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 2.0
+  },
+  {
+    "run_id": 47389799611,
+    "repo": "evenwebb/tesla-owners-club-uk-events-calendar",
+    "workflow_name": "Scrape Tesla Owners UK Events",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T17:42:00Z",
+    "duration_seconds": 24.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47352689363,
+    "repo": "evenwebb/MacUpdater-Profiles",
+    "workflow_name": "Daily Profile Health Check",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T14:19:22Z",
+    "duration_seconds": 9.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47352254817,
+    "repo": "evenwebb/cornwall-waste-collection-calendar-generator",
+    "workflow_name": "Run Cornwall scraper",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T14:16:52Z",
+    "duration_seconds": 13.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47290598893,
+    "repo": "evenwebb/evenwebb",
+    "workflow_name": "Update Profile README",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T07:36:39Z",
+    "duration_seconds": 16.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47266234897,
+    "repo": "evenwebb/dealspotter",
+    "workflow_name": "tests",
+    "event": "schedule",
+    "conclusion": "failure",
+    "created_at": "2026-12-04T04:23:36Z",
+    "duration_seconds": 13.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47260529562,
+    "repo": "evenwebb/aliestimate",
+    "workflow_name": "Refresh bot IP list",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T03:37:07Z",
+    "duration_seconds": 15.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 1.0
+  },
+  {
+    "run_id": 47236738576,
+    "repo": "evenwebb/github-actions-usage-tracker",
+    "workflow_name": "Collect & Deploy",
+    "event": "schedule",
+    "conclusion": "success",
+    "created_at": "2026-12-04T00:30:30Z",
+    "duration_seconds": 90.0,
+    "queue_seconds": 0.0,
+    "billable_minutes_total": 3.0
+  },
+  {
     "run_id": 47167583172,
     "repo": "evenwebb/epic-free-games-scraper",
     "workflow_name": "Scrape Epic Games and Deploy to GitHub Pages",
@@ -39,9 +237,9 @@
     "event": "schedule",
     "conclusion": "success",
     "created_at": "2026-12-03T12:59:02Z",
-    "duration_seconds": null,
+    "duration_seconds": 15.0,
     "queue_seconds": 0.0,
-    "billable_minutes_total": 0.0
+    "billable_minutes_total": 1.0
   },
   {
     "run_id": 47105119699,
@@ -61,9 +259,9 @@
     "event": "schedule",
     "conclusion": "success",
     "created_at": "2026-12-03T12:22:36Z",
-    "duration_seconds": null,
+    "duration_seconds": 46.0,
     "queue_seconds": 0.0,
-    "billable_minutes_total": 0.0
+    "billable_minutes_total": 1.0
   },
   {
     "run_id": 47102773260,
@@ -83,9 +281,9 @@
     "event": "schedule",
     "conclusion": "success",
     "created_at": "2026-12-03T12:07:02Z",
-    "duration_seconds": null,
+    "duration_seconds": 117.0,
     "queue_seconds": 0.0,
-    "billable_minutes_total": 0.0
+    "billable_minutes_total": 2.0
   },
   {
     "run_id": 47091281593,
@@ -127,9 +325,9 @@
     "event": "push",
     "conclusion": "success",
     "created_at": "2026-12-03T10:31:25Z",
-    "duration_seconds": null,
+    "duration_seconds": 102.0,
     "queue_seconds": 0.0,
-    "billable_minutes_total": 0.0
+    "billable_minutes_total": 2.0
   },
   {
     "run_id": 47086555687,
@@ -19246,237 +19444,6 @@
     "conclusion": "success",
     "created_at": "2026-09-06T03:40:31Z",
     "duration_seconds": 13.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33996695267,
-    "repo": "evenwebb/OctoCal",
-    "workflow_name": "Scrape Octopus Energy Free Electricity",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T22:42:51Z",
-    "duration_seconds": 11.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33989155386,
-    "repo": "evenwebb/OctoCal",
-    "workflow_name": "Scrape Octopus Energy Free Electricity",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T20:07:25Z",
-    "duration_seconds": 13.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33989048248,
-    "repo": "evenwebb/evenwebb",
-    "workflow_name": "Update Profile README",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T20:05:17Z",
-    "duration_seconds": 18.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33982559466,
-    "repo": "evenwebb/epic-free-games-scraper",
-    "workflow_name": "Scrape Epic Games and Deploy to GitHub Pages",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T17:57:41Z",
-    "duration_seconds": 6.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33980278653,
-    "repo": "evenwebb/OctoCal",
-    "workflow_name": "Scrape Octopus Energy Free Electricity",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T17:13:23Z",
-    "duration_seconds": 8.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33973092445,
-    "repo": "evenwebb/OctoCal",
-    "workflow_name": "Scrape Octopus Energy Free Electricity",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T14:52:17Z",
-    "duration_seconds": 14.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33972987384,
-    "repo": "evenwebb/evenwebb",
-    "workflow_name": "Update Profile README",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T14:50:13Z",
-    "duration_seconds": 13.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33969376006,
-    "repo": "evenwebb/stmewan-parish-council-calendar",
-    "workflow_name": "pages build and deployment",
-    "event": "dynamic",
-    "conclusion": "success",
-    "created_at": "2026-09-05T13:36:12Z",
-    "duration_seconds": 37.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 3.0
-  },
-  {
-    "run_id": 33969361215,
-    "repo": "evenwebb/stmewan-parish-council-calendar",
-    "workflow_name": "Update iCal Feed",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T13:35:56Z",
-    "duration_seconds": 14.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33968577352,
-    "repo": "evenwebb/merlin-cinemas",
-    "workflow_name": "pages build and deployment",
-    "event": "dynamic",
-    "conclusion": "success",
-    "created_at": "2026-09-05T13:19:47Z",
-    "duration_seconds": 43.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 3.0
-  },
-  {
-    "run_id": 33968546790,
-    "repo": "evenwebb/merlin-cinemas",
-    "workflow_name": "Scrape Cinema Calendar",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T13:19:08Z",
-    "duration_seconds": 39.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33967975094,
-    "repo": "evenwebb/wtw-cinemas",
-    "workflow_name": "pages build and deployment",
-    "event": "dynamic",
-    "conclusion": "success",
-    "created_at": "2026-09-05T13:07:20Z",
-    "duration_seconds": 30.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 3.0
-  },
-  {
-    "run_id": 33967849971,
-    "repo": "evenwebb/wtw-cinemas",
-    "workflow_name": "Scrape Cinema Calendar",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T13:04:45Z",
-    "duration_seconds": 153.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 3.0
-  },
-  {
-    "run_id": 33965769357,
-    "repo": "evenwebb/tesla-owners-club-uk-events-calendar",
-    "workflow_name": "Scrape Tesla Owners UK Events",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T12:20:41Z",
-    "duration_seconds": 23.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33960179289,
-    "repo": "evenwebb/OctoCal",
-    "workflow_name": "Scrape Octopus Energy Free Electricity",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T10:15:52Z",
-    "duration_seconds": 10.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33960040331,
-    "repo": "evenwebb/evenwebb",
-    "workflow_name": "Update Profile README",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T10:12:52Z",
-    "duration_seconds": 18.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33959376472,
-    "repo": "evenwebb/MacUpdater-Profiles",
-    "workflow_name": "Daily Profile Health Check",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T09:57:58Z",
-    "duration_seconds": 12.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33959246503,
-    "repo": "evenwebb/cornwall-waste-collection-calendar-generator",
-    "workflow_name": "Run Cornwall scraper",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T09:54:55Z",
-    "duration_seconds": 12.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33942699923,
-    "repo": "evenwebb/OctoCal",
-    "workflow_name": "Scrape Octopus Energy Free Electricity",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T03:44:46Z",
-    "duration_seconds": 13.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 1.0
-  },
-  {
-    "run_id": 33942680114,
-    "repo": "evenwebb/github-actions-usage-tracker",
-    "workflow_name": "Collect & Deploy",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T03:44:19Z",
-    "duration_seconds": 55.0,
-    "queue_seconds": 0.0,
-    "billable_minutes_total": 2.0
-  },
-  {
-    "run_id": 33942418493,
-    "repo": "evenwebb/evenwebb",
-    "workflow_name": "Update Profile README",
-    "event": "schedule",
-    "conclusion": "success",
-    "created_at": "2026-09-05T03:38:35Z",
-    "duration_seconds": 17.0,
     "queue_seconds": 0.0,
     "billable_minutes_total": 1.0
   }
