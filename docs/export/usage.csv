@@ -1,4 +1,23 @@
 run_id,repo,workflow_name,event,conclusion,created_at,duration_seconds,queue_seconds,billable_minutes_total
+50932508906,evenwebb/evenwebb,Update Profile README,schedule,success,2026-12-22T00:11:24Z,16.0,0.0,1.0
+50927575688,evenwebb/epic-free-games-scraper,Scrape Epic Games and Deploy to GitHub Pages,schedule,success,2026-12-21T23:41:25Z,10.0,0.0,1.0
+50919455226,evenwebb/epic-free-games-scraper,Scrape Epic Games and Deploy to GitHub Pages,schedule,success,2026-12-21T22:55:15Z,39.0,0.0,1.0
+50887524120,evenwebb/penrice-calendar-scraper,pages build and deployment,dynamic,success,2026-12-21T20:05:10Z,33.0,0.0,3.0
+50887450694,evenwebb/penrice-calendar-scraper,Update iCal Feed,schedule,success,2026-12-21T20:04:47Z,17.0,0.0,1.0
+50886415116,evenwebb/stmewan-parish-council-calendar,pages build and deployment,dynamic,success,2026-12-21T19:59:18Z,37.0,0.0,3.0
+50886349819,evenwebb/stmewan-parish-council-calendar,Update iCal Feed,schedule,success,2026-12-21T19:58:56Z,15.0,0.0,1.0
+50883593422,evenwebb/merlin-cinemas,pages build and deployment,dynamic,success,2026-12-21T19:43:54Z,36.0,0.0,3.0
+50883436841,evenwebb/merlin-cinemas,Scrape Cinema Calendar,schedule,success,2026-12-21T19:43:02Z,35.0,0.0,1.0
+50882155987,evenwebb/wtw-cinemas,pages build and deployment,dynamic,success,2026-12-21T19:36:01Z,45.0,0.0,3.0
+50881993413,evenwebb/wtw-cinemas,Scrape Cinema Calendar,schedule,success,2026-12-21T19:35:10Z,46.0,0.0,1.0
+50871060618,evenwebb/tesla-owners-club-uk-events-calendar,Deploy GitHub Pages,workflow_dispatch,success,2026-12-21T18:36:35Z,16.0,0.0,2.0
+50870887250,evenwebb/tesla-owners-club-uk-events-calendar,Scrape Tesla Owners UK Events,schedule,success,2026-12-21T18:35:42Z,34.0,0.0,1.0
+50857107249,evenwebb/epic-free-games-scraper,Database Integrity Check,schedule,success,2026-12-21T17:23:00Z,16.0,0.0,1.0
+50823820043,evenwebb/evenwebb,Update Profile README,schedule,success,2026-12-21T14:35:48Z,19.0,0.0,1.0
+50818709489,evenwebb/cornwall-waste-collection-calendar-generator,Run Cornwall scraper,schedule,success,2026-12-21T14:09:34Z,12.0,0.0,1.0
+50782730088,evenwebb/dealspotter,tests,schedule,failure,2026-12-21T10:41:46Z,78.0,0.0,2.0
+50773381578,evenwebb/aliestimate,Refresh bot IP list,schedule,success,2026-12-21T09:47:08Z,14.0,0.0,1.0
+50730526103,evenwebb/github-actions-usage-tracker,Collect & Deploy,schedule,success,2026-12-21T04:47:21Z,74.0,0.0,3.0
 50729968912,evenwebb/evenwebb,Update Profile README,schedule,success,2026-12-21T04:42:30Z,19.0,0.0,1.0
 50680846352,evenwebb/evenwebb,Update Profile README,schedule,success,2026-12-20T21:14:48Z,16.0,0.0,1.0
 50676864328,evenwebb/epic-free-games-scraper,Scrape Epic Games and Deploy to GitHub Pages,schedule,success,2026-12-20T20:37:00Z,14.0,0.0,1.0
@@ -1803,22 +1822,3 @@ run_id,repo,workflow_name,event,conclusion,created_at,duration_seconds,queue_sec
 35816780125,evenwebb/OctoCal,Scrape Octopus Energy Free Electricity,schedule,success,2026-09-23T04:03:33Z,11.0,0.0,1.0
 35816758608,evenwebb/github-actions-usage-tracker,Collect & Deploy,schedule,success,2026-09-23T04:03:14Z,149.0,0.0,3.0
 35816403906,evenwebb/evenwebb,Update Profile README,schedule,success,2026-09-23T03:57:56Z,16.0,0.0,1.0
-35784219406,evenwebb/OctoCal,Scrape Octopus Energy Free Electricity,schedule,success,2026-09-22T21:03:17Z,10.0,0.0,1.0
-35784053151,evenwebb/evenwebb,Update Profile README,schedule,success,2026-09-22T21:01:44Z,18.0,0.0,1.0
-35774744422,evenwebb/epic-free-games-scraper,Scrape Epic Games and Deploy to GitHub Pages,schedule,success,2026-09-22T19:35:15Z,97.0,0.0,2.0
-35755265030,evenwebb/OctoCal,Scrape Octopus Energy Free Electricity,schedule,success,2026-09-22T16:36:47Z,10.0,0.0,1.0
-35754994694,evenwebb/evenwebb,Update Profile README,schedule,success,2026-09-22T16:34:20Z,25.0,0.0,1.0
-35745854590,evenwebb/stmewan-parish-council-calendar,pages build and deployment,dynamic,success,2026-09-22T15:13:48Z,82.0,0.0,3.0
-35745823797,evenwebb/stmewan-parish-council-calendar,Update iCal Feed,schedule,success,2026-09-22T15:13:32Z,14.0,0.0,1.0
-35740979141,evenwebb/merlin-cinemas,pages build and deployment,dynamic,success,2026-09-22T14:32:08Z,159.0,0.0,5.0
-35740896563,evenwebb/merlin-cinemas,Scrape Cinema Calendar,schedule,success,2026-09-22T14:31:24Z,42.0,0.0,1.0
-35739168203,evenwebb/wtw-cinemas,pages build and deployment,dynamic,success,2026-09-22T14:16:30Z,54.0,0.0,3.0
-35738852687,evenwebb/wtw-cinemas,Scrape Cinema Calendar,schedule,success,2026-09-22T14:13:50Z,148.0,0.0,3.0
-35736441096,evenwebb/tesla-owners-club-uk-events-calendar,Scrape Tesla Owners UK Events,schedule,success,2026-09-22T13:52:54Z,24.0,0.0,1.0
-35720353572,evenwebb/OctoCal,Scrape Octopus Energy Free Electricity,schedule,success,2026-09-22T11:14:36Z,16.0,0.0,1.0
-35720126187,evenwebb/evenwebb,Update Profile README,schedule,success,2026-09-22T11:12:08Z,18.0,0.0,1.0
-35718877945,evenwebb/MacUpdater-Profiles,Daily Profile Health Check,schedule,success,2026-09-22T10:58:29Z,11.0,0.0,1.0
-35718634158,evenwebb/cornwall-waste-collection-calendar-generator,Run Cornwall scraper,schedule,success,2026-09-22T10:55:39Z,11.0,0.0,1.0
-35687179898,evenwebb/OctoCal,Scrape Octopus Energy Free Electricity,schedule,success,2026-09-22T04:31:01Z,13.0,0.0,1.0
-35685609069,evenwebb/github-actions-usage-tracker,Collect & Deploy,schedule,success,2026-09-22T04:06:28Z,49.0,0.0,2.0
-35685243240,evenwebb/evenwebb,Update Profile README,schedule,success,2026-09-22T04:00:40Z,19.0,0.0,1.0
