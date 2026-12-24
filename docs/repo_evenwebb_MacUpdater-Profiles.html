@@ -222,7 +222,7 @@
         <div class="header">
             <h1>&#9889; Actions Usage</h1>
             <div class="header-right">
-                <span class="muted" style="font-size:0.8rem">Data through 2026-12-23</span>
+                <span class="muted" style="font-size:0.8rem">Data through 2026-12-24</span>
                 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark mode">
                     <span class="light-icon">&#9728;&#65039;</span>
                     <span class="dark-icon">&#127769;</span>
@@ -254,8 +254,8 @@
     <div class="card">
         <h2>Failure Streaks</h2>
         
-        <div class="stat-big">12</div>
-        <div class="stat-label">pages build and deployment · 24.0 wasted min</div>
+        <div class="stat-big">2</div>
+        <div class="stat-label">pages build and deployment · 4.0 wasted min</div>
         
     </div>
 </div>
@@ -314,8 +314,8 @@
             
             <tr>
                 <td class="mono">pages build and deployment</td>
-                <td><span class="badge badge-failure">12</span></td>
-                <td class="mono">24.0 min</td>
+                <td><span class="badge badge-failure">2</span></td>
+                <td class="mono">4.0 min</td>
                 <td class="mono">2026-07-05T08:50:35</td>
             </tr>
             
@@ -333,8 +333,8 @@
                 
                 <tr>
                     <td class="mono">health-check</td>
-                    <td>12</td>
-                    <td class="mono">12.0 min</td>
+                    <td>11</td>
+                    <td class="mono">11.0 min</td>
                 </tr>
                 
             </tbody>
@@ -348,49 +348,49 @@
                 
                 <tr>
                     <td class="mono">Check remote profile health (rotating batch)</td>
-                    <td>12</td>
-                    <td class="mono">54.0s</td>
+                    <td>11</td>
+                    <td class="mono">46.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run actions/checkout@v5</td>
-                    <td>12</td>
-                    <td class="mono">21.0s</td>
+                    <td>11</td>
+                    <td class="mono">20.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Generate health badge</td>
-                    <td>12</td>
-                    <td class="mono">15.0s</td>
+                    <td>11</td>
+                    <td class="mono">14.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Auto-close health issue if all clear</td>
-                    <td>12</td>
+                    <td>11</td>
                     <td class="mono">9.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Set up job</td>
-                    <td>12</td>
-                    <td class="mono">8.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Open or update issue for broken profiles</td>
-                    <td>12</td>
-                    <td class="mono">4.0s</td>
+                    <td>11</td>
+                    <td class="mono">7.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Validate all profile JSON</td>
-                    <td>12</td>
+                    <td>11</td>
                     <td class="mono">3.0s</td>
                 </tr>
                 
                 <tr>
+                    <td class="mono">Open or update issue for broken profiles</td>
+                    <td>11</td>
+                    <td class="mono">2.0s</td>
+                </tr>
+                
+                <tr>
                     <td class="mono">Post Run actions/setup-python@v6</td>
-                    <td>12</td>
+                    <td>11</td>
                     <td class="mono">2.0s</td>
                 </tr>
                 
@@ -445,8 +445,8 @@
             
             <tr>
                 <td class="mono">2026-06</td>
-                <td class="mono">66.0</td>
-                <td>47</td>
+                <td class="mono">59.0</td>
+                <td>42</td>
             </tr>
             
         </tbody>
@@ -462,7 +462,7 @@
 
         <footer>
             <span>GitHub Actions Usage Tracker</span>
-            <span>Last updated: 2026-12-23 05:26 UTC</span>
+            <span>Last updated: 2026-12-24 05:30 UTC</span>
         </footer>
     </div>
 
@@ -564,7 +564,7 @@
             labels: ["2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"],
             datasets: [{
                 label: 'Minutes',
-                data: [66.0, 44.0, 32.0, 31.0, 36.0, 30.0, 4.0],
+                data: [59.0, 44.0, 32.0, 31.0, 36.0, 30.0, 4.0],
                 backgroundColor: colors.bar,
                 borderColor: colors.line,
                 borderWidth: 1
