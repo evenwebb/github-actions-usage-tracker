@@ -646,6 +646,12 @@ def main() -> None:
         action="store_true",
         help="Also audit workflow files across repos and store results",
     )
+    parser.add_argument(
+        "--days",
+        type=int,
+        default=None,
+        help="Days of history to fetch (overrides the default 48-hour window and --backfill)",
+    )
     args = parser.parse_args()
 
     token = os.environ.get("ACTIONS_USAGE_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -662,7 +668,10 @@ def main() -> None:
     init_db(conn)
 
     started_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    if args.backfill:
+    if args.days and args.days > 0:
+        created_after = datetime.now(timezone.utc) - timedelta(days=args.days)
+        log.info("Custom range mode: fetching runs from last %d days", args.days)
+    elif args.backfill:
         created_after = datetime.now(timezone.utc) - timedelta(days=90)
         log.info("Backfill mode: fetching runs from last 90 days")
     else:
@@ -671,7 +680,7 @@ def main() -> None:
 
     conn.execute(
         "INSERT INTO collection_log (started_at, backfill) VALUES (?, ?)",
-        (started_at, 1 if args.backfill else 0),
+        (started_at, 1 if (args.backfill or (args.days and args.days > 2)) else 0),
     )
     log_id = conn.execute("SELECT last_insert_rowid()").fetchone()[0]
 

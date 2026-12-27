@@ -397,7 +397,7 @@ def audit_repo_api(
 def format_markdown(issues: list[dict]) -> str:
     """Format issues as Markdown for PR comment."""
     if not issues:
-        return "## GitHub Actions Audit\n\nNo issues found."
+        return "## GitHub Actions Cost & Risk Audit\n\nNo issues found."
     by_severity = {"high": [], "medium": [], "low": []}
     for i in issues:
         sev = i.get("severity", "medium")

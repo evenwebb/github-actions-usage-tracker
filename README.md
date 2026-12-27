@@ -253,6 +253,7 @@ pip install -r requirements.txt
 |---------|-------------|
 | `python collect.py` | Fetch last 48 hours |
 | `python collect.py --backfill` | Fetch last 90 days |
+| `python collect.py --days 14` | Fetch last N days |
 | `python generate.py` | Build dashboard to `docs/` |
 
 ---
