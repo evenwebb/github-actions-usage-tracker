@@ -222,7 +222,7 @@
         <div class="header">
             <h1>&#9889; Actions Usage</h1>
             <div class="header-right">
-                <span class="muted" style="font-size:0.8rem">Data through 2026-12-28</span>
+                <span class="muted" style="font-size:0.8rem">Data through 2026-12-29</span>
                 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark mode">
                     <span class="light-icon">&#9728;&#65039;</span>
                     <span class="dark-icon">&#127769;</span>
@@ -273,9 +273,9 @@
             
             <tr>
                 <td class="mono">Tests</td>
-                <td>1</td>
-                <td class="mono">49.0s</td>
-                <td class="mono">3.0</td>
+                <td>2</td>
+                <td class="mono">48.0s</td>
+                <td class="mono">6.0</td>
                 <td class="mono">0</td>
                 <td>
                     
@@ -341,9 +341,9 @@
             
             <tr>
                 <td class="mono">Tests</td>
-                <td>1</td>
-                <td>1</td>
-                <td class="mono">3.0</td>
+                <td>2</td>
+                <td>2</td>
+                <td class="mono">6.0</td>
                 <td class="mono">3.0</td>
             </tr>
             
@@ -386,7 +386,25 @@
             <tbody>
                 
                 <tr>
+                    <td class="mono">test (3.10)</td>
+                    <td>2</td>
+                    <td class="mono">2.0 min</td>
+                </tr>
+                
+                <tr>
                     <td class="mono">deploy</td>
+                    <td>2</td>
+                    <td class="mono">2.0 min</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">test (3.12)</td>
+                    <td>2</td>
+                    <td class="mono">2.0 min</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">test (3.11)</td>
                     <td>2</td>
                     <td class="mono">2.0 min</td>
                 </tr>
@@ -403,24 +421,6 @@
                     <td class="mono">1.0 min</td>
                 </tr>
                 
-                <tr>
-                    <td class="mono">test (3.10)</td>
-                    <td>1</td>
-                    <td class="mono">1.0 min</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">test (3.12)</td>
-                    <td>1</td>
-                    <td class="mono">1.0 min</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">test (3.11)</td>
-                    <td>1</td>
-                    <td class="mono">1.0 min</td>
-                </tr>
-                
             </tbody>
         </table>
     </div>
@@ -431,9 +431,33 @@
             <tbody>
                 
                 <tr>
+                    <td class="mono">Set up Python</td>
+                    <td>2</td>
+                    <td class="mono">12.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Install package</td>
+                    <td>2</td>
+                    <td class="mono">12.0s</td>
+                </tr>
+                
+                <tr>
                     <td class="mono">Validate Pages bundle</td>
                     <td>2</td>
                     <td class="mono">11.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Install package</td>
+                    <td>2</td>
+                    <td class="mono">11.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Install package</td>
+                    <td>2</td>
+                    <td class="mono">10.0s</td>
                 </tr>
                 
                 <tr>
@@ -443,39 +467,15 @@
                 </tr>
                 
                 <tr>
+                    <td class="mono">Set up Node.js</td>
+                    <td>2</td>
+                    <td class="mono">5.0s</td>
+                </tr>
+                
+                <tr>
                     <td class="mono">Set up job</td>
                     <td>2</td>
                     <td class="mono">4.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Upload Pages artifact</td>
-                    <td>2</td>
-                    <td class="mono">2.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Check out repo</td>
-                    <td>2</td>
-                    <td class="mono">1.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Configure GitHub Pages</td>
-                    <td>2</td>
-                    <td class="mono">1.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Complete job</td>
-                    <td>2</td>
-                    <td class="mono">0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Post Check out repo</td>
-                    <td>2</td>
-                    <td class="mono">0s</td>
                 </tr>
                 
             </tbody>
@@ -493,8 +493,8 @@
             
             <tr>
                 <td class="mono">2026-12</td>
-                <td class="mono">7.0</td>
-                <td>5</td>
+                <td class="mono">10.0</td>
+                <td>6</td>
             </tr>
             
         </tbody>
@@ -505,12 +505,12 @@
 <div class="card">
     <h2>Recent Runs</h2>
     <div class="chart-wrap"><canvas id="sparkline" height="80"></canvas></div>
-    <div class="muted" style="margin-top: 0.5rem; font-size: 0.85rem;">Last 15 runs · Green = success, Red = failure</div>
+    <div class="muted" style="margin-top: 0.5rem; font-size: 0.85rem;">Last 16 runs · Green = success, Red = failure</div>
 </div>
 
         <footer>
             <span>GitHub Actions Usage Tracker</span>
-            <span>Last updated: 2026-12-28 05:31 UTC</span>
+            <span>Last updated: 2026-12-29 06:33 UTC</span>
         </footer>
     </div>
 
@@ -581,7 +581,7 @@
         danger: style.getPropertyValue('--danger').trim(),
     };
 
-    const recent = [{"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:41:34Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:42:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:49:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:49:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:52:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:52:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:54:50Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:54:50Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:57:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:57:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-12-27T11:17:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "failure", "created_at": "2026-12-27T11:17:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:18:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:18:05Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:24:01Z", "queue_seconds": 0.0}];
+    const recent = [{"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:41:34Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:42:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:49:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:49:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:52:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:52:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:54:50Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:54:50Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-06-08T22:57:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-06-08T22:57:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-12-27T11:17:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "failure", "created_at": "2026-12-27T11:17:58Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:18:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:18:05Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:24:01Z", "queue_seconds": 0.0}, {"billable_minutes_total": 3.0, "conclusion": "success", "created_at": "2026-12-28T14:22:48Z", "queue_seconds": 0.0}];
     new Chart(document.getElementById('sparkline'), {
         type: 'bar',
         data: {
@@ -612,7 +612,7 @@
             labels: ["2026-12"],
             datasets: [{
                 label: 'Minutes',
-                data: [7.0],
+                data: [10.0],
                 backgroundColor: colors.bar,
                 borderColor: colors.line,
                 borderWidth: 1
