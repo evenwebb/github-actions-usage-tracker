@@ -222,7 +222,7 @@
         <div class="header">
             <h1>&#9889; Actions Usage</h1>
             <div class="header-right">
-                <span class="muted" style="font-size:0.8rem">Data through 2026-12-31</span>
+                <span class="muted" style="font-size:0.8rem">Data through 2027-01-01</span>
                 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark mode">
                     <span class="light-icon">&#9728;&#65039;</span>
                     <span class="dark-icon">&#127769;</span>
@@ -266,131 +266,12 @@
         <thead><tr><th>Workflow</th><th>Runs</th><th>Avg Dur</th><th>Total Min</th><th>Wasted</th><th>Success</th></tr></thead>
         <tbody>
             
-            <tr>
-                <td class="mono">Refresh bot IP list</td>
-                <td>31</td>
-                <td class="mono">14.9s</td>
-                <td class="mono">31.0</td>
-                <td class="mono">0</td>
-                <td>
-                    
-                    
-                    <span class="badge badge-success">100.0%</span>
-                    
-                </td>
-            </tr>
-            
-            <tr>
-                <td class="mono">Deploy via FTP</td>
-                <td>2</td>
-                <td class="mono">40.0s</td>
-                <td class="mono">4.0</td>
-                <td class="mono">0</td>
-                <td>
-                    
-                    
-                    <span class="badge badge-success">100.0%</span>
-                    
-                </td>
-            </tr>
-            
-            <tr>
-                <td class="mono">Tests</td>
-                <td>2</td>
-                <td class="mono">21.0s</td>
-                <td class="mono">2.0</td>
-                <td class="mono">0</td>
-                <td>
-                    
-                    
-                    <span class="badge badge-success">100.0%</span>
-                    
-                </td>
-            </tr>
-            
-            <tr>
-                <td class="mono">github_actions in /. - Update #1826714599</td>
-                <td>1</td>
-                <td class="mono">47.0s</td>
-                <td class="mono">1.0</td>
-                <td class="mono">0</td>
-                <td>
-                    
-                    
-                    <span class="badge badge-success">100.0%</span>
-                    
-                </td>
-            </tr>
-            
-            <tr>
-                <td class="mono">github_actions in /. - Update #1826714631</td>
-                <td>1</td>
-                <td class="mono">46.0s</td>
-                <td class="mono">1.0</td>
-                <td class="mono">0</td>
-                <td>
-                    
-                    
-                    <span class="badge badge-success">100.0%</span>
-                    
-                </td>
-            </tr>
+            <tr><td colspan="6" class="muted">No workflow runs this month.</td></tr>
             
         </tbody>
     </table>
 </div>
 
-
-<div class="card">
-    <h2>Workflow Efficiency</h2>
-    <div class="muted" style="margin-bottom:0.75rem">Minutes consumed per successful run. Higher = more expensive per success.</div>
-    <table>
-        <thead><tr><th>Workflow</th><th>Runs</th><th>Successes</th><th>Total Min</th><th>Min/Success</th></tr></thead>
-        <tbody>
-            
-            <tr>
-                <td class="mono">Deploy via FTP</td>
-                <td>2</td>
-                <td>2</td>
-                <td class="mono">4.0</td>
-                <td class="mono">2.0</td>
-            </tr>
-            
-            <tr>
-                <td class="mono">Refresh bot IP list</td>
-                <td>31</td>
-                <td>31</td>
-                <td class="mono">31.0</td>
-                <td class="mono">1.0</td>
-            </tr>
-            
-            <tr>
-                <td class="mono">Tests</td>
-                <td>2</td>
-                <td>2</td>
-                <td class="mono">2.0</td>
-                <td class="mono">1.0</td>
-            </tr>
-            
-            <tr>
-                <td class="mono">github_actions in /. - Update #1826714599</td>
-                <td>1</td>
-                <td>1</td>
-                <td class="mono">1.0</td>
-                <td class="mono">1.0</td>
-            </tr>
-            
-            <tr>
-                <td class="mono">github_actions in /. - Update #1826714631</td>
-                <td>1</td>
-                <td>1</td>
-                <td class="mono">1.0</td>
-                <td class="mono">1.0</td>
-            </tr>
-            
-        </tbody>
-    </table>
-</div>
 
 
 
@@ -404,24 +285,24 @@
                 
                 <tr>
                     <td class="mono">refresh</td>
-                    <td>31</td>
-                    <td class="mono">31.0 min</td>
+                    <td>34</td>
+                    <td class="mono">32.0 min</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">test</td>
-                    <td>2</td>
-                    <td class="mono">2.0 min</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">test</td>
-                    <td>2</td>
+                    <td>3</td>
                     <td class="mono">2.0 min</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">ftp-deploy</td>
+                    <td>4</td>
+                    <td class="mono">2.0 min</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">test</td>
                     <td>2</td>
                     <td class="mono">2.0 min</td>
                 </tr>
@@ -436,6 +317,12 @@
                     <td class="mono">Dependabot</td>
                     <td>1</td>
                     <td class="mono">1.0 min</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">test / test</td>
+                    <td>2</td>
+                    <td class="mono">0 min</td>
                 </tr>
                 
             </tbody>
@@ -448,51 +335,51 @@
             <tbody>
                 
                 <tr>
-                    <td class="mono">Run actions/checkout@v5</td>
-                    <td>28</td>
-                    <td class="mono">134.0s</td>
+                    <td class="mono">Set up PHP</td>
+                    <td>33</td>
+                    <td class="mono">207.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Set up PHP</td>
-                    <td>31</td>
-                    <td class="mono">81.0s</td>
+                    <td>2</td>
+                    <td class="mono">194.0s</td>
                 </tr>
                 
                 <tr>
-                    <td class="mono">Upload bot IP list</td>
-                    <td>31</td>
-                    <td class="mono">78.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Set up job</td>
-                    <td>31</td>
-                    <td class="mono">33.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Download current crawler ranges</td>
-                    <td>31</td>
-                    <td class="mono">28.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Run actions/checkout@v7</td>
+                    <td class="mono">Set up PHP</td>
                     <td>3</td>
-                    <td class="mono">19.0s</td>
+                    <td class="mono">140.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run actions/checkout@v5</td>
-                    <td>2</td>
-                    <td class="mono">11.0s</td>
+                    <td>27</td>
+                    <td class="mono">129.0s</td>
                 </tr>
                 
                 <tr>
-                    <td class="mono">Deploy via FTP</td>
+                    <td class="mono">Upload bot IP list</td>
+                    <td>33</td>
+                    <td class="mono">81.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Set up Python</td>
                     <td>2</td>
-                    <td class="mono">9.0s</td>
+                    <td class="mono">57.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Run actions/checkout@v7</td>
+                    <td>6</td>
+                    <td class="mono">37.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Set up job</td>
+                    <td>33</td>
+                    <td class="mono">36.0s</td>
                 </tr>
                 
             </tbody>
@@ -510,8 +397,8 @@
             
             <tr>
                 <td class="mono">2026-12</td>
-                <td class="mono">39.0</td>
-                <td>37</td>
+                <td class="mono">41.0</td>
+                <td>44</td>
             </tr>
             
             <tr>
@@ -551,7 +438,7 @@
 
         <footer>
             <span>GitHub Actions Usage Tracker</span>
-            <span>Last updated: 2026-12-31 05:40 UTC</span>
+            <span>Last updated: 2027-01-01 05:59 UTC</span>
         </footer>
     </div>
 
@@ -622,7 +509,7 @@
         danger: style.getPropertyValue('--danger').trim(),
     };
 
-    const recent = [{"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-09T15:35:52Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-10T17:21:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-11T18:43:37Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-12T17:26:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-13T16:43:12Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-14T18:01:53Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-15T22:14:44Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-16T13:46:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-17T08:56:36Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-18T08:53:56Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-18T16:36:22Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-18T16:37:19Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-18T17:22:03Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-18T17:23:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-19T08:41:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-20T08:46:35Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-21T09:47:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-22T09:36:30Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-23T09:13:11Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-24T09:31:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-25T09:34:25Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-26T09:08:45Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T09:31:10Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T10:57:39Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:28Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:31Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:35Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-28T10:28:10Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-29T10:06:05Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-30T09:58:36Z", "queue_seconds": 0.0}];
+    const recent = [{"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-16T13:46:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-17T08:56:36Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-18T08:53:56Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-18T16:36:22Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-18T16:37:19Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-18T17:22:03Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-18T17:23:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-19T08:41:38Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-20T08:46:35Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-21T09:47:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-22T09:36:30Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-23T09:13:11Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-24T09:31:06Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-25T09:34:25Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-26T09:08:45Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T09:31:10Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T10:57:39Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:28Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:31Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:35Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-28T10:28:10Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-29T10:06:05Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-30T09:58:36Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-31T09:53:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2026-12-31T20:28:31Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2026-12-31T20:32:44Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "failure", "created_at": "2026-12-31T20:35:49Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "skipped", "created_at": "2026-12-31T20:39:43Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2026-12-31T20:42:22Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-31T20:47:24Z", "queue_seconds": 0.0}];
     new Chart(document.getElementById('sparkline'), {
         type: 'bar',
         data: {
@@ -653,7 +540,7 @@
             labels: ["2026-08", "2026-09", "2026-10", "2026-11", "2026-12"],
             datasets: [{
                 label: 'Minutes',
-                data: [25.0, 12.0, 31.0, 73.0, 39.0],
+                data: [25.0, 12.0, 31.0, 73.0, 41.0],
                 backgroundColor: colors.bar,
                 borderColor: colors.line,
                 borderWidth: 1
