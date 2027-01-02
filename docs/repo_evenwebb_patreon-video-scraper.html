@@ -222,7 +222,7 @@
         <div class="header">
             <h1>&#9889; Actions Usage</h1>
             <div class="header-right">
-                <span class="muted" style="font-size:0.8rem">Data through 2027-01-01</span>
+                <span class="muted" style="font-size:0.8rem">Data through 2027-01-02</span>
                 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark mode">
                     <span class="light-icon">&#9728;&#65039;</span>
                     <span class="dark-icon">&#127769;</span>
@@ -395,12 +395,6 @@
                 <td>6</td>
             </tr>
             
-            <tr>
-                <td class="mono">2026-07</td>
-                <td class="mono">4.0</td>
-                <td>4</td>
-            </tr>
-            
         </tbody>
     </table>
 </div>
@@ -414,7 +408,7 @@
 
         <footer>
             <span>GitHub Actions Usage Tracker</span>
-            <span>Last updated: 2027-01-01 05:59 UTC</span>
+            <span>Last updated: 2027-01-02 05:29 UTC</span>
         </footer>
     </div>
 
@@ -513,10 +507,10 @@
     new Chart(document.getElementById('repoMonthlyChart'), {
         type: 'bar',
         data: {
-            labels: ["2026-07", "2026-08", "2026-09", "2027-01"],
+            labels: ["2026-08", "2026-09", "2027-01"],
             datasets: [{
                 label: 'Minutes',
-                data: [4.0, 6.0, 2.0, 2.0],
+                data: [6.0, 2.0, 2.0],
                 backgroundColor: colors.bar,
                 borderColor: colors.line,
                 borderWidth: 1

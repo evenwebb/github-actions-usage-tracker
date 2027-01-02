@@ -222,7 +222,7 @@
         <div class="header">
             <h1>&#9889; Actions Usage</h1>
             <div class="header-right">
-                <span class="muted" style="font-size:0.8rem">Data through 2027-01-01</span>
+                <span class="muted" style="font-size:0.8rem">Data through 2027-01-02</span>
                 <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle light/dark mode">
                     <span class="light-icon">&#9728;&#65039;</span>
                     <span class="dark-icon">&#127769;</span>
@@ -266,12 +266,65 @@
         <thead><tr><th>Workflow</th><th>Runs</th><th>Avg Dur</th><th>Total Min</th><th>Wasted</th><th>Success</th></tr></thead>
         <tbody>
             
-            <tr><td colspan="6" class="muted">No workflow runs this month.</td></tr>
+            <tr>
+                <td class="mono">github_actions in /. - Update #1846153481</td>
+                <td>1</td>
+                <td class="mono">31.0s</td>
+                <td class="mono">1.0</td>
+                <td class="mono">0</td>
+                <td>
+                    
+                    
+                    <span class="badge badge-success">100.0%</span>
+                    
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="mono">tests</td>
+                <td>2</td>
+                <td class="mono">457.5s</td>
+                <td class="mono">0</td>
+                <td class="mono">0</td>
+                <td>
+                    
+                    
+                    <span class="badge badge-success">100.0%</span>
+                    
+                </td>
+            </tr>
             
         </tbody>
     </table>
 </div>
 
+
+<div class="card">
+    <h2>Workflow Efficiency</h2>
+    <div class="muted" style="margin-bottom:0.75rem">Minutes consumed per successful run. Higher = more expensive per success.</div>
+    <table>
+        <thead><tr><th>Workflow</th><th>Runs</th><th>Successes</th><th>Total Min</th><th>Min/Success</th></tr></thead>
+        <tbody>
+            
+            <tr>
+                <td class="mono">github_actions in /. - Update #1846153481</td>
+                <td>1</td>
+                <td>1</td>
+                <td class="mono">1.0</td>
+                <td class="mono">1.0</td>
+            </tr>
+            
+            <tr>
+                <td class="mono">tests</td>
+                <td>2</td>
+                <td>2</td>
+                <td class="mono">0</td>
+                <td class="mono">0.0</td>
+            </tr>
+            
+        </tbody>
+    </table>
+</div>
 
 
 
@@ -290,32 +343,32 @@
                 </tr>
                 
                 <tr>
+                    <td class="mono">browser runtime</td>
+                    <td>14</td>
+                    <td class="mono">9.0 min</td>
+                </tr>
+                
+                <tr>
                     <td class="mono">tests (3/3)</td>
-                    <td>12</td>
+                    <td>14</td>
                     <td class="mono">9.0 min</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">tests (1/3)</td>
-                    <td>12</td>
-                    <td class="mono">9.0 min</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">browser runtime</td>
-                    <td>12</td>
+                    <td>14</td>
                     <td class="mono">9.0 min</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">tests (2/3)</td>
-                    <td>12</td>
+                    <td>14</td>
                     <td class="mono">9.0 min</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">dependency audit</td>
-                    <td>12</td>
+                    <td>14</td>
                     <td class="mono">9.0 min</td>
                 </tr>
                 
@@ -348,44 +401,44 @@
                 
                 <tr>
                     <td class="mono">Run test shard</td>
-                    <td>12</td>
-                    <td class="mono">383.0s</td>
+                    <td>14</td>
+                    <td class="mono">455.0s</td>
+                </tr>
+                
+                <tr>
+                    <td class="mono">Run shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a</td>
+                    <td>14</td>
+                    <td class="mono">358.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run test shard</td>
-                    <td>12</td>
-                    <td class="mono">315.0s</td>
+                    <td>14</td>
+                    <td class="mono">357.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a</td>
-                    <td>12</td>
-                    <td class="mono">278.0s</td>
+                    <td>14</td>
+                    <td class="mono">354.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a</td>
-                    <td>12</td>
-                    <td class="mono">271.0s</td>
+                    <td>14</td>
+                    <td class="mono">344.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a</td>
-                    <td>12</td>
-                    <td class="mono">269.0s</td>
+                    <td>14</td>
+                    <td class="mono">318.0s</td>
                 </tr>
                 
                 <tr>
                     <td class="mono">Run test shard</td>
-                    <td>12</td>
-                    <td class="mono">246.0s</td>
-                </tr>
-                
-                <tr>
-                    <td class="mono">Run shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a</td>
-                    <td>12</td>
-                    <td class="mono">238.0s</td>
+                    <td>14</td>
+                    <td class="mono">284.0s</td>
                 </tr>
                 
             </tbody>
@@ -400,6 +453,12 @@
     <table style="margin-top: 1rem;">
         <thead><tr><th>Month</th><th>Minutes</th><th>Runs</th></tr></thead>
         <tbody>
+            
+            <tr>
+                <td class="mono">2027-01</td>
+                <td class="mono">1.0</td>
+                <td>3</td>
+            </tr>
             
             <tr>
                 <td class="mono">2026-12</td>
@@ -432,7 +491,7 @@
 
         <footer>
             <span>GitHub Actions Usage Tracker</span>
-            <span>Last updated: 2027-01-01 05:59 UTC</span>
+            <span>Last updated: 2027-01-02 05:29 UTC</span>
         </footer>
     </div>
 
@@ -503,7 +562,7 @@
         danger: style.getPropertyValue('--danger').trim(),
     };
 
-    const recent = [{"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-15T23:14:41Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-16T14:28:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-17T09:56:40Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-18T09:41:39Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-19T09:18:00Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-20T09:27:14Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-21T10:41:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-22T10:20:01Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-23T10:11:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-23T18:43:42Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-23T19:36:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T10:04:24Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T10:22:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T10:28:13Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T11:06:15Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-25T10:40:11Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "failure", "created_at": "2026-12-25T19:06:40Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-25T19:08:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-26T10:07:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-27T10:22:51Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-27T11:17:36Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:39Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:40Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-28T11:38:50Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-29T11:07:12Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-30T10:50:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "failure", "created_at": "2026-12-31T11:04:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "failure", "created_at": "2026-12-31T20:27:28Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "failure", "created_at": "2026-12-31T20:42:41Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2026-12-31T21:09:22Z", "queue_seconds": 0.0}];
+    const recent = [{"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-18T09:41:39Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-19T09:18:00Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-20T09:27:14Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-21T10:41:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-22T10:20:01Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-23T10:11:46Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-23T18:43:42Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "failure", "created_at": "2026-12-23T19:36:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T10:04:24Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T10:22:17Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T10:28:13Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-24T11:06:15Z", "queue_seconds": 0.0}, {"billable_minutes_total": 2.0, "conclusion": "success", "created_at": "2026-12-25T10:40:11Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "failure", "created_at": "2026-12-25T19:06:40Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-25T19:08:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-26T10:07:21Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-27T10:22:51Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-27T11:17:36Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:39Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2026-12-27T11:17:40Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-28T11:38:50Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-29T11:07:12Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "success", "created_at": "2026-12-30T10:50:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 5.0, "conclusion": "failure", "created_at": "2026-12-31T11:04:08Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "failure", "created_at": "2026-12-31T20:27:28Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "failure", "created_at": "2026-12-31T20:42:41Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2026-12-31T21:09:22Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2027-01-01T11:12:02Z", "queue_seconds": 0.0}, {"billable_minutes_total": 0.0, "conclusion": "success", "created_at": "2027-01-01T12:21:04Z", "queue_seconds": 0.0}, {"billable_minutes_total": 1.0, "conclusion": "success", "created_at": "2027-01-01T14:10:02Z", "queue_seconds": 0.0}];
     new Chart(document.getElementById('sparkline'), {
         type: 'bar',
         data: {
@@ -531,10 +590,10 @@
     new Chart(document.getElementById('repoMonthlyChart'), {
         type: 'bar',
         data: {
-            labels: ["2026-10", "2026-11", "2026-12"],
+            labels: ["2026-10", "2026-11", "2026-12", "2027-01"],
             datasets: [{
                 label: 'Minutes',
-                data: [45.0, 82.0, 106.0],
+                data: [45.0, 82.0, 106.0, 1.0],
                 backgroundColor: colors.bar,
                 borderColor: colors.line,
                 borderWidth: 1
